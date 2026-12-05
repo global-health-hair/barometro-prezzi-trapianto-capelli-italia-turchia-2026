@@ -1,0 +1,20 @@
+# Barometro prezzi trapianto di capelli: Italia e Turchia 2026 (lettura del 17-nov-2026)
+
+**DOI (Zenodo):** 10.5281/zenodo.24505589 · **Autore:** Global Health Hair, reparto marketing · **Licenza:** CC-BY 4.0
+**Pagina originale (metodo completo, fonti e aggiornamenti):** https://trapiantocapillareturchia.com/blog/barometro-prezzi-trapianto-capelli-italia-turchia-2026/?utm_source=github&utm_medium=referral&utm_campaign=it-portali
+
+## Conflitto di interessi
+L'autore vende lo stesso servizio (trapianto di capelli a Istanbul). Per questo il barometro riporta solo frasi e cifre pubblicate dalle cliniche stesse, con la fonte di ciascuna, e nessun giudizio di qualità.
+
+## Contenuto
+- `prezzi-italia.csv`: 9 cliniche italiane (prezzi verificati il 30-10-2026): clinica, città, frase pubblicata, valore, data di verifica, URL della fonte.
+- `prezzi-turchia.csv`: 8 cliniche turche con prezzo in euro (verificati a ottobre 2026 e ricontrollati il 17-11-2026): clinica, frase pubblicata, valore d'ingresso, URL della fonte.
+
+## Metodo
+- Si leggono le pagine pubbliche dei listini di ogni clinica e si copia la frase esatta con il prezzo.
+- Nessuna conversione di valuta: le cliniche che pubblicano solo in dollari non entrano nella mediana.
+- Lettura del 17-11-2026, stesse 8 pagine turche e stesso metodo di ottobre: prezzi d'ingresso da 1.700 € a 3.500 €, mediana 2.675 € (Italia: mediana 3.000 €).
+- Solo 2 cliniche turche su 8 dichiarano per iscritto che il prezzo non dipende dal numero di innesti; 2 su 8 lo fanno dipendere dagli innesti; 4 su 8 non lo indicano.
+
+## Limiti
+I valori non sono omogenei (innesti, prezzo per UF, pacchetti con hotel). Non sono preventivi e non garantiscono un prezzo per ogni paziente. Il campione è piccolo: è un barometro, non una statistica di mercato.
