@@ -18,3 +18,8 @@ L'autore vende lo stesso servizio (trapianto di capelli a Istanbul). Per questo 
 
 ## Limiti
 I valori non sono omogenei (innesti, prezzo per UF, pacchetti con hotel). Non sono preventivi e non garantiscono un prezzo per ogni paziente. Il campione è piccolo: è un barometro, non una statistica di mercato.
+
+
+## Altre copie e grafici
+- Figshare (DOI): https://doi.org/10.6084/m9.figshare.35233471.v1
+- Grafico interattivo (Flourish): https://public.flourish.studio/visualisation/31159499/
