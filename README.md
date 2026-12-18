@@ -23,3 +23,7 @@ I valori non sono omogenei (innesti, prezzo per UF, pacchetti con hotel). Non so
 ## Altre copie e grafici
 - Figshare (DOI): https://doi.org/10.6084/m9.figshare.35233471.v1
 - Grafico interattivo (Flourish): https://public.flourish.studio/visualisation/31159499/
+
+
+## Prezzi pubblicati dall'autore
+Per confronto, il listino completo dell'autore è pubblicato nella pagina [prezzi del trapianto di capelli in Turchia](https://trapiantocapillareturchia.com/prezzi/): pacchetto Premium 1.990 € senza voli, Premium Plus 2.390 € con volo (fino a 400 €). Le condizioni del prezzo che non dipende dal numero di innesti sono spiegate nella guida al [trapianto di capelli a prezzo fisso](https://trapiantocapillareturchia.com/prezzo-fisso-senza-limite-innesti/).
