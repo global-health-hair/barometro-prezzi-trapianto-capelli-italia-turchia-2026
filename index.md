@@ -27,7 +27,7 @@ Qui il totale cresce con il numero di innesti. Nei listini italiani letti si va 
 | 2,50 € per unità | 5.000 € |
 | 4,50 € per unità | 9.000 € |
 
-La stessa clinica che applica 2,50 € pubblica anche il totale per 4.000 unità: 9.000 €. È una formula trasparente, ma il numero di innesti diventa la voce che decide la spesa.
+La stessa clinica che applica 2,50 € pubblica anche il totale per 4.500 innesti: 10.000 €. È una formula trasparente, ma il numero di innesti diventa la voce che decide la spesa.
 
 **Da chiedere:** chi stabilisce il numero di innesti, e quando? Se in sala ne servono di più, il conto cambia?
 
@@ -39,7 +39,7 @@ Alcuni listini mostrano una forbice, per esempio da 4.500 € a 8.500 €. È pi
 
 ### 4. Il pacchetto
 
-È la formula tipica delle cliniche in Turchia. I prezzi d'ingresso letti il 17 novembre 2026 vanno da 1.700 € a 3.500 €. Spesso comprende hotel e trasferimenti, ma il contenuto cambia da una clinica all'altra. Un dettaglio pesa più degli altri: solo 2 cliniche su 8 scrivono che il prezzo non dipende dal numero di innesti, 2 lo collegano agli innesti e 4 non lo dicono.
+È la formula tipica delle cliniche in Turchia. I prezzi d'ingresso letti il 27 dicembre 2026 vanno da 1.700 € a 4.000 €. Spesso comprende hotel e trasferimenti, ma il contenuto cambia da una clinica all'altra. Un dettaglio pesa più degli altri: alla lettura del 17 novembre solo 2 cliniche su 8 scrivevano che il prezzo non dipende dal numero di innesti, 2 lo collegavano agli innesti e 4 non lo dicevano.
 
 **Da chiedere:** il volo è compreso? Quante notti? Il prezzo resta uguale se gli innesti aumentano?
 
