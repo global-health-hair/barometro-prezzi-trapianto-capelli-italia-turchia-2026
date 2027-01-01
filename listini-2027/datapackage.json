@@ -1,0 +1,188 @@
+{
+ "name": "barometro-prezzi-trapianto-capelli-2027-01",
+ "title": "Barometro dei prezzi del trapianto di capelli in Italia e in Turchia, edizione gennaio 2027",
+ "version": "2027.01",
+ "created": "2027-01-01",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Global Health Hair, reparto marketing",
+   "path": "https://trapiantocapillareturchia.com/",
+   "role": "author"
+  }
+ ],
+ "resources": [
+  {
+   "name": "turchia",
+   "path": "turchia.csv",
+   "title": "Listini in Turchia",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "clinica",
+      "type": "string"
+     },
+     {
+      "name": "tipo_entita",
+      "type": "string"
+     },
+     {
+      "name": "tecnica",
+      "type": "string"
+     },
+     {
+      "name": "prezzo_2000",
+      "type": "number"
+     },
+     {
+      "name": "prezzo_3000",
+      "type": "number"
+     },
+     {
+      "name": "prezzo_4000",
+      "type": "number"
+     },
+     {
+      "name": "minimo",
+      "type": "number"
+     },
+     {
+      "name": "massimo",
+      "type": "number"
+     },
+     {
+      "name": "tipo_prezzo",
+      "type": "string"
+     },
+     {
+      "name": "notti_hotel",
+      "type": "string"
+     },
+     {
+      "name": "citazione",
+      "type": "string"
+     },
+     {
+      "name": "nota",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "letto_il",
+      "type": "datetime",
+      "format": "any"
+     },
+     {
+      "name": "sha256",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "italia",
+   "path": "italia.csv",
+   "title": "Listini in Italia",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "clinica",
+      "type": "string"
+     },
+     {
+      "name": "tipo_entita",
+      "type": "string"
+     },
+     {
+      "name": "tecnica",
+      "type": "string"
+     },
+     {
+      "name": "prezzo_2000",
+      "type": "number"
+     },
+     {
+      "name": "prezzo_3000",
+      "type": "number"
+     },
+     {
+      "name": "prezzo_4000",
+      "type": "number"
+     },
+     {
+      "name": "minimo",
+      "type": "number"
+     },
+     {
+      "name": "massimo",
+      "type": "number"
+     },
+     {
+      "name": "tipo_prezzo",
+      "type": "string"
+     },
+     {
+      "name": "notti_hotel",
+      "type": "string"
+     },
+     {
+      "name": "citazione",
+      "type": "string"
+     },
+     {
+      "name": "nota",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "letto_il",
+      "type": "datetime",
+      "format": "any"
+     },
+     {
+      "name": "sha256",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "escluse",
+   "path": "escluse.csv",
+   "title": "Siti non inclusi",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "clinica_o_sito",
+      "type": "string"
+     },
+     {
+      "name": "paese",
+      "type": "string"
+     },
+     {
+      "name": "motivo",
+      "type": "string"
+     }
+    ]
+   }
+  }
+ ]
+}
