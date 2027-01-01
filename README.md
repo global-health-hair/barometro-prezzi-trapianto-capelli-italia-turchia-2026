@@ -6,7 +6,7 @@
 ## Conflitto di interessi
 L'autore vende lo stesso servizio (trapianto di capelli a Istanbul). Per questo il barometro riporta solo frasi e cifre pubblicate dalle cliniche stesse, con la fonte di ciascuna, e nessun giudizio di qualità.
 
-**Nuova edizione, gennaio 2027:** [60 listini per un trapianto FUE da 3.000 innesti](https://global-health-hair.github.io/barometro-prezzi-trapianto-capelli-italia-turchia-2026/listini-2027/), 38 in Turchia e 22 in Italia, con grafico e filtri. I file sono nella cartella [`listini-2027`](listini-2027).
+**Nuova edizione, gennaio 2027:** [61 listini per un trapianto FUE da 3.000 innesti](https://global-health-hair.github.io/barometro-prezzi-trapianto-capelli-italia-turchia-2026/listini-2027/), 38 in Turchia e 23 in Italia, con grafico e filtri. I file sono nella cartella [`listini-2027`](listini-2027).
 
 ## Contenuto
 - `prezzi-italia.csv`: 9 cliniche italiane (prezzi verificati il 27-12-2026): clinica, città, frase pubblicata, valore, data di verifica, URL della fonte.

@@ -10,7 +10,7 @@ Due cliniche possono scrivere «da 3.000 euro» e chiedere, alla fine, cifre mol
 
 *Chi scrive: il reparto marketing di Global Health Hair, che organizza trapianti di capelli a Istanbul. Abbiamo quindi un interesse nel tema: per questo i dati sono scaricabili e ogni riga porta alla fonte.*
 
-**Nuova edizione, gennaio 2027:** [60 listini per lo stesso intervento, clinica per clinica](listini-2027/), con grafico, filtri e dati aperti.
+**Nuova edizione, gennaio 2027:** [61 listini per lo stesso intervento, clinica per clinica](listini-2027/), con grafico, filtri e dati aperti.
 
 ## Le quattro formule
 
