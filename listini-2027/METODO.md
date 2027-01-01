@@ -23,4 +23,4 @@ Caso secondario: 2.000 e 4.000 innesti, solo dove la pagina permette di saperlo.
 
 **Precisazioni dopo la seconda lettura (1-1-2027), applicate a tutte le righe:** una pagina senza data vale come datata dall'anno nel piè di pagina; un listino che offre solo l'impianto DHI è «solo DHI» anche se l'estrazione è FUE; una pagina che si contraddice su hotel e transfer non entra; un prezzo senza il costo della struttura non entra; chi dichiara di operare con ospedali o cliniche partner è «intermediario».
 
-Dopo una terza verifica: i siti esclusi per errore sono rientrati (Luna Clinic, Dr. Serkan Aygın), la regola sulle date è stata applicata a tutti i piè di pagina, e chi include hotel e transfer solo in alcuni pacchetti, senza dire quali, non entra.
+Dopo una terza verifica: i siti esclusi per errore sono rientrati (Luna Clinic, Dr. Serkan Aygın, Clinica Ireos), la regola sulle date è stata applicata a tutti i piè di pagina, e chi include hotel e transfer solo in alcuni pacchetti, senza dire quali, non entra.
