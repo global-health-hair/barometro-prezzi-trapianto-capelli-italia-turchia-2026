@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Se usi questi dati, cita la fonte."
+type: dataset
+title: "Barometro dei prezzi del trapianto di capelli in Italia e in Turchia"
+version: "2027.01"
+date-released: "2027-01-01"
+authors:
+  - name: "Global Health Hair, reparto marketing"
+    website: "https://trapiantocapillareturchia.com/"
+url: "https://global-health-hair.github.io/barometro-prezzi-trapianto-capelli-italia-turchia-2026/listini-2027/"
+license: CC-BY-4.0
