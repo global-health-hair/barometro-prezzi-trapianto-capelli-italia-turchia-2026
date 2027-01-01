@@ -17,12 +17,26 @@ L'autore vende lo stesso servizio (trapianto di capelli a Istanbul). Per questo 
 - Lettura del 27-12-2026, stesse 17 cliniche: 13 prezzi invariati e 4 cambiati (3 in Turchia, 1 in Italia). Turchia: prezzi d'ingresso da 1.700 € a 4.000 €, mediana 2.820 €. Italia: da 2.900 € a 5.000 €, mediana 3.000 €.
 - Alla lettura di novembre, solo 2 cliniche turche su 8 dichiarano per iscritto che il prezzo non dipende dal numero di innesti; 2 su 8 lo fanno dipendere dagli innesti; 4 su 8 non lo indicano.
 
+## Prezzi d'ingresso in Turchia (27-12-2026)
+| Clinica (Turchia) | Frase pubblicata | Prezzo d'ingresso |
+|---|---|---|
+| Dr. Serkan Aygin | «tra €1.700 e €2.500» (FUE standard, circa 2.000 innesti) | 1.700 € |
+| Turk Health Expert | «FUE from €1,990 … all-inclusive, fixed price» | 1.990 € |
+| Alpha Clinic Turkey | «Our 2027 packages start from €1,900 for FUE» | 1.900 € |
+| Hairmedico | «all-inclusive packages start from €2,900» | 2.900 € |
+| Hair Center of Turkey | «Sapphire FUE €2,750 – €3,950» | 2.750 € |
+| Hermest Clinic | «Sapphire FUE From €2,890 … Any graft count, all-inclusive» | 2.890 € |
+| Cosmedica | «DHI Sapphire hair transplant package costs € 3,290» | 3.290 € |
+| Hair of Istanbul | «€4,000 for up to 1,500 grafts» | 4.000 € |
+| **Global Health Hair** (autori del barometro: prezzo fuori dal calcolo della mediana) | 1.990 €, voli esclusi; il prezzo non cambia con il numero di innesti. Con volo fino a 400 €: 2.390 € | 1.990 € |
+
+Prezzi d'ingresso in euro letti il 27 dicembre 2026 sui siti delle cliniche; la fonte di ogni riga è nel file [prezzi-turchia.csv](prezzi-turchia.csv). Sono prezzi dichiarati, non preventivi: innesti, tecnica e servizi compresi cambiano da una clinica all'altra.
+
 ## Limiti
 I valori non sono omogenei (innesti, prezzo per UF, pacchetti con hotel). Non sono preventivi e non garantiscono un prezzo per ogni paziente. Il campione è piccolo: è un barometro, non una statistica di mercato.
 
 
 ## Altre copie e grafici
-- Figshare (DOI): https://doi.org/10.6084/m9.figshare.35233471.v1
 - Grafico interattivo (Flourish): https://public.flourish.studio/visualisation/31159499/
 
 
@@ -31,5 +45,4 @@ Per confronto, il listino completo dell'autore è pubblicato nella pagina [prezz
 
 ## Guide correlate
 - [Checklist del preventivo per il trapianto di capelli in Turchia](https://trapianto-capelli-turchia-checklist.netlify.app/)
-- - [Quanto costa il trapianto di capelli in Turchia nel 2026: le domande da fare](https://prezzi-trapianto-capelli-turchia.blogspot.com/2026/12/trapianto-di-capelli-in-turchia-quanto.html)
-  - 
+- [Quanto costa il trapianto di capelli in Turchia nel 2026: le domande da fare](https://prezzi-trapianto-capelli-turchia.blogspot.com/2026/12/trapianto-di-capelli-in-turchia-quanto.html)

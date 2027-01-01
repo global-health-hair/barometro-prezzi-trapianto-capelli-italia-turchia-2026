@@ -41,6 +41,20 @@ Alcuni listini mostrano una forbice, per esempio da 4.500 € a 8.500 €. È pi
 
 È la formula tipica delle cliniche in Turchia. I prezzi d'ingresso letti il 27 dicembre 2026 vanno da 1.700 € a 4.000 €. Spesso comprende hotel e trasferimenti, ma il contenuto cambia da una clinica all'altra. Un dettaglio pesa più degli altri: alla lettura del 17 novembre solo 2 cliniche su 8 scrivevano che il prezzo non dipende dal numero di innesti, 2 lo collegavano agli innesti e 4 non lo dicevano.
 
+| Clinica (Turchia) | Frase pubblicata | Prezzo d'ingresso |
+|---|---|---|
+| Dr. Serkan Aygin | «tra €1.700 e €2.500» (FUE standard, circa 2.000 innesti) | 1.700 € |
+| Turk Health Expert | «FUE from €1,990 … all-inclusive, fixed price» | 1.990 € |
+| Alpha Clinic Turkey | «Our 2027 packages start from €1,900 for FUE» | 1.900 € |
+| Hairmedico | «all-inclusive packages start from €2,900» | 2.900 € |
+| Hair Center of Turkey | «Sapphire FUE €2,750 – €3,950» | 2.750 € |
+| Hermest Clinic | «Sapphire FUE From €2,890 … Any graft count, all-inclusive» | 2.890 € |
+| Cosmedica | «DHI Sapphire hair transplant package costs € 3,290» | 3.290 € |
+| Hair of Istanbul | «€4,000 for up to 1,500 grafts» | 4.000 € |
+| **Global Health Hair** (autori del barometro: prezzo fuori dal calcolo della mediana) | 1.990 €, voli esclusi; il prezzo non cambia con il numero di innesti. Con volo fino a 400 €: 2.390 € | 1.990 € |
+
+Prezzi d'ingresso in euro letti il 27 dicembre 2026 sui siti delle cliniche; la fonte di ogni riga è nel file [prezzi-turchia.csv](prezzi-turchia.csv). Sono prezzi dichiarati, non preventivi: innesti, tecnica e servizi compresi cambiano da una clinica all'altra.
+
 **Da chiedere:** il volo è compreso? Quante notti? Il prezzo resta uguale se gli innesti aumentano?
 
 ## Come confrontare due preventivi in cinque minuti
